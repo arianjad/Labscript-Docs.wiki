@@ -54,7 +54,7 @@ connection_table_py = %(labscriptlib)s\connection_table.py
 
 
 ### Note on Path Modifications:
-All other paths can be modified as needed. If you choose to modify file names (i.e. connection_table file name or user_devices folder), remember to update the corresponding entries in this configuration file.
+All other paths can be modified as needed. If you choose to modify file names, remember to update the corresponding entries in this configuration file.
 
 
 ## 2. Userlib
