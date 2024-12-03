@@ -1,13 +1,4 @@
-  * [Basic Installation](#basic-installation)
-  * [Developer Installation](#developer-installation)
-  * [Main ](#main-)
-    * [Remote Synchronization](#remote-synchronization)
-    * [Local-Only Folders](#local-only-folders)
-    * [Custom Local Folders](#custom-local-folders)
-    * [Synchronized Content](#synchronized-content)
-  * [Developer Install Folders](#developer-install-folders)
-    * [Key Points:](#key-points:)
-
+16falsedefaultlisttrue
 ## Basic Installation
 Upon installing the Labscript application, a labscript-suite folder is automatically created with the following subfolders:
 
@@ -145,4 +136,4 @@ The developer install folders (BLACS, labscript-devices, and labscript-utils) co
 
 *****
 
-    [[category.confluence]] 
+    

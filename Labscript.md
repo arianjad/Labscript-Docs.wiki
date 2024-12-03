@@ -5,10 +5,10 @@
 * Get started with page templates:
 
 
-    * [[Template - How-to guide|Template---How-to-guide]]
+    * Template - How-to guide
 
 
-    * [[Template - Troubleshooting article|Template---Troubleshooting-article]]
+    * Template - Troubleshooting article
 
 
 
@@ -141,4 +141,4 @@ Related Links
 
 *****
 
-    [[category.confluence]] 
+    

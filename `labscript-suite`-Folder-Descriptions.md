@@ -1,21 +1,6 @@
 This document outlines the key folders and files within the labscript-suite directory. This directory should generally not be moved after labscript has been installed.
 
-* [Core Folders](#core-folders)
-  * [1. Labconfig](#1.-labconfig)
-    * [Important Configuration Parameters:](#important-configuration-parameters:)
-    * [Note on Path Modifications:](#note-on-path-modifications:)
-  * [2. Userlib](#2.-userlib)
-    * [2.1 analysislib/%(apparatus_name)](#2.1-analysislib/%(apparatus_name))
-    * [2.2 labscriptlib/%(apparatus_name)](#2.2-labscriptlib/%(apparatus_name))
-* [Supporting Folders](#supporting-folders)
-    * [3. app_saved_configs](#3.-app_saved_configs)
-    * [4. Logs](#4.-logs)
-  * [Developer Installation Folders](#developer-installation-folders)
-    * [5. BLACS](#5.-blacs)
-    * [6. Labscript-devices](#6.-labscript-devices)
-    * [7. Labscript-utils](#7.-labscript-utils)
-  * [PC-Specific Folders](#pc-specific-folders)
-
+16falsedefaultlisttrue
 # Core Folders
 
 ## 1. Labconfig
@@ -25,9 +10,7 @@ Contains configuration files for the application, including:
 
 This is the main configuration file. Key sections include:
 
-
-```none
-[DEFAULT]
+none\[DEFAULT]
 apparatus_name = main_experiment_control
 shared_drive = C:
 experiment_shot_storage = %(shared_drive)s\Experiments\%(apparatus_name)s
@@ -38,11 +21,9 @@ analysislib = %(userlib)s\analysislib\%(apparatus_name)s
 app_saved_configs = %(labscript_suite)s\app_saved_configs\%(apparatus_name)s
 user_devices = user_devices
 
-[paths]
+\[paths]
 connection_table_h5 = %(experiment_shot_storage)s\connection_table.h5
 connection_table_py = %(labscriptlib)s\connection_table.py
-```
-
 ### Important Configuration Parameters:
 
 * apparatus_name: Set this to a name that describes your specific experiment.
@@ -120,4 +101,4 @@ Some folders may be specific to individual PC setups. These are created during t
 
 *****
 
-    [[category.confluence]] 
+    

@@ -32,4 +32,4 @@ functionalities
 
 *****
 
-    [[category.confluence]] 
+    

@@ -38,12 +38,12 @@ Specifying param sweeps 
 
  
 
-![GetImage (4).png](images/storage/GetImage (4).png)
 
-![GetImage (5).png](images/storage/GetImage (5).png)
+
+
 
 
 
 *****
 
-    [[category.confluence]] 
+    

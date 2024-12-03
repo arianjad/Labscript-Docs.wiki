@@ -4,7 +4,7 @@ For more details, see the official labscript Connection Table documentation: [ht
 # Overview:
 The  **connection table** is an intuitive way to map out the way input/output devices are connected to each other in the lab. The following figure is a good visualization of a sample connection table and the connections between all the devices.
 
-![image-20240819-141159.png](images/storage/image-20240819-141159.png)
+
 ## Device Hierarchy
 There are 3 families of devices
 
@@ -44,9 +44,7 @@ The connection table is defined in the connection_table.py file, that lives in t
 
 
 ## Importing the Devices
-
-```py
-##### Import from the official Labscript Devices ###########
+py##### Import from the official Labscript Devices ###########
 from labscript_devices.PrawnBlaster.labscript_devices import PrawnBlaster
 from labscript_devices.NI_DAQmx.models.NI_PXIe_6361 import NI_PXIe_6361
 from labscript_devices.NI_DAQmx.models.NI_PCIe_6363 import NI_PCIe_6363
@@ -56,8 +54,6 @@ from labscript_devices.NI_DAQmx.models.NI_PXIe_6535 import NI_PXIe_6535
 ##### Import from the custom RaX user_devices ###############
 from user_devices.RemoteControl.labscript_devices import RemoteControl, RemoteAnalogOut, RemoteAnalogMonitor
 from user_devices.NuvuCamera.labscript_devices import NuvuCamera
-```
-
 * import the device from the labscript official devices (labscript-devices folder) or from user defined devices (userlib/user_devices folder)
 
 
@@ -67,9 +63,7 @@ from user_devices.NuvuCamera.labscript_devices import NuvuCamera
 
 
 ### Importing Other Connections/Devices: (??)
-
-```py
-from labscript import (
+pyfrom labscript import (
     DigitalOut,
     AnalogOut,
     AnalogIn,
@@ -77,24 +71,20 @@ from labscript import (
     stop,
     add_time_marker
 )
-```
-
 ## Examples
 
 ### Pseudoclock
-
-```py
-# PseudoClock
+py# PseudoClock
 pb = PrawnBlaster(
     name='pb',
     com_port='COM5',
     num_pseudoclocks=2
 )
 
-clockline_0 = pb.clocklines[0]
-clockline_1 = pb.clocklines[1]] ]></ac:plain-text-body></ac:structured-macro><ul><li><p>this implicitly creates 2 <code>pseudoclock</code> devices, and a <code>clockline</code> for each.</p></li></ul><h3>NI Device</h3><ac:structured-macro ac:name="code" ac:schema-version="1" ac:macro-id="68326628-9fc9-4d15-a5d6-84e010c49018"><ac:parameter ac:name="language">py</ac:parameter><ac:plain-text-body><![CDATA[# NI-6361 Multi-Function Card used for.....
+clockline_0 = pb.clocklines\[0]
+clockline_1 = pb.clocklines\[1]] ]></ac:plain-text-body></ac:structured-macro><ul><li><p>this implicitly creates 2 <code>pseudoclock</code> devices, and a <code>clockline</code> for each.</p></li></ul><h3>NI Device</h3><ac:structured-macro ac:name="code" ac:schema-version="1" ac:macro-id="68326628-9fc9-4d15-a5d6-84e010c49018"><ac:parameter ac:name="language">py</ac:parameter><ac:plain-text-body><!\[CDATA\[# NI-6361 Multi-Function Card used for.....
 ni_6361_max_name = "PXI1Slot8" # NI card name configured in and obtained from NI MAX software
-ni_6361_clockline = pb.clocklines[1] 
+ni_6361_clockline = pb.clocklines\[1] 
 
 ni_6361_mio = NI_PXIe_6361(
     name='ni_6361_mio', 
@@ -103,8 +93,6 @@ ni_6361_mio = NI_PXIe_6361(
     MAX_name=f'{ni_6361_max_name}',
     acquisition_rate=1000e3,
 )
-```
-
 * will implicitly set up the device based on the internal settings/capabilities of the device
 
 
@@ -114,9 +102,7 @@ ni_6361_mio = NI_PXIe_6361(
 
 
 ### Input/output Signals
-
-```py
-ao0_6361 = AnalogOut(name='ao0_6361', parent_device=ni_6361_mio, connection='ao0')
+pyao0_6361 = AnalogOut(name='ao0_6361', parent_device=ni_6361_mio, connection='ao0')
 ao1_6361 = AnalogOut(name='ao1_6361', parent_device=ni_6361_mio, connection='ao1')
 
 do0_6361 = DigitalOut(name='do0_6361', parent_device=ni_6361_mio, connection='port0/line0')
@@ -124,17 +110,13 @@ do1_6361 = DigitalOut(name='do1_6361', parent_device=ni_6361_mio, connection='po
 
 ai0_6361 = AnalogIn(name='ai0_6361', parent_device=ni_6361_mio, connection='ai0')
 ai1_6361 = AnalogIn(name='ai1_6361', parent_device=ni_6361_mio, connection='ai1')
-```
-
 * 
 
 
 
 
 ### Nuvu Camera
-
-```py
-# Nuvu Camera
+py# Nuvu Camera
 # NOTE: The initialization of the NuvuCamera creates an implicit DO under the name "camera_trigger" at the specified connection.
 camera = NuvuCamera(
     name="camera",
@@ -146,8 +128,6 @@ camera = NuvuCamera(
 # NOTE: The NI-DAQmx driver requires an even number of digital output channels.
 # If you have an odd number of DOs in use, create a dummy DO to satisfy this requirement.
 DigitalOut(name='dummy_for_even', parent_device=ni_6361_mio, connection='port0/line3')
-```
-
 * s
 
 
@@ -165,14 +145,12 @@ DigitalOut(name='dummy_for_even', parent_device=ni_6361_mio, connection='port0/l
 
 
 
-![image-20240819-154859.png](images/storage/image-20240819-154859.png)
+
 * you can further understand what each of the parameters does by ctrl+click on the device class name, which brings you to the initialization function. the doc string in the initialization function will hopefully provide you with a lot more details on the params. Here is the init and docstring of the PrawnBlaster pseudoclock: 
 
 
 
-
-```py
-def __init__(
+pydef __init__(
     self,
     name,
     trigger_device=None,
@@ -201,10 +179,10 @@ def __init__(
         trigger_connection (str, optional): Which output of the `trigger_device`
             is connected to the PrawnBlaster hardware trigger input.
         out_pins (list, optional): What outpins to use for the pseudoclock outputs.
-            Must have length of at least `num_pseudoclocks`. Defaults to `[9,11,13,15]`
+            Must have length of at least `num_pseudoclocks`. Defaults to `\[9,11,13,15]`
         in_pins (list, optional): What inpins to use for the pseudoclock hardware
             triggering. Must have length of at least `num_pseudoclocks`. 
-            Defaults to `[0,0,0,0]`
+            Defaults to `\[0,0,0,0]`
         clock_frequency (float, optional): Frequency of clock. Standard range
             accepts up to 133 MHz. An experimental overclocked firmware is 
             available that allows higher frequencies.
@@ -216,8 +194,6 @@ def __init__(
             perform its own wait monitoring.
 
     """
-```
-
 * it should be simple enough to read through the code associated with a param you are interested in to see how it is configured in the backend.
 
 
@@ -228,4 +204,4 @@ def __init__(
 
 *****
 
-    [[category.confluence]] 
+    

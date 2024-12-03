@@ -45,7 +45,7 @@ Each device is made up of 3 classes that handle the various tasks.
     * Defines the software control to the hardware. Any action that involves the hardware will invoke the corresponding function inside the BLACS_worker file to make the driver call to the hardware. Perhaps this is best exampled using some examples:  
 
 
-    * ![image-20240821-141712.png](images/storage/image-20240821-141712.png)
+    * 
     * You interface with the camera GUI and click the snap button. This schedules the snap worker class function that configures the camera (tells the camera to acquire an image), retrieves the images, and then stops the acquisition.
 
 
@@ -67,4 +67,4 @@ Each device is made up of 3 classes that handle the various tasks.
 
 *****
 
-    [[category.confluence]] 
+    

@@ -1,17 +1,4 @@
-* [Introduction](#introduction)
-* [How is the communication done?](#how-is-the-communication-done?)
-    * [Synchronous Communication](#synchronous-communication)
-* [Features that can be implemented using the communication protocols:](#features-that-can-be-implemented-using-the-communication-protocols:)
-* [Feature Implementation Examples](#feature-implementation-examples)
-    * [Manual Control of LabVIEW Laser Lock:](#manual-control-of-labview-laser-lock:)
-    * [Reflecting UNEXPECTED changes from ExternalSoftware GUI to BLACS GUI](#reflecting-unexpected-changes-from-externalsoftware-gui-to-blacs-gui)
-    * [Reflecting EXPECTED changes from ExternalSoftware GUI to BLACS GUI](#reflecting-expected-changes-from-externalsoftware-gui-to-blacs-gui)
-    * [Setting LabVIEW Laser Lock Before a Shot:](#setting-labview-laser-lock-before-a-shot:)
-    * [Setting Ablation Laser Coords before Shot #1:](#setting-ablation-laser-coords-before-shot-#1:)
-    * [Setting Ablation Laser Coords Before Shot #2:](#setting-ablation-laser-coords-before-shot-#2:)
-    * [Keeping track of values for each shot:](#keeping-track-of-values-for-each-shot:)
-* [Full Device Implementation Examples](#full-device-implementation-examples)
-
+16truenonelisttrue
 # Introduction
 The ExternalSoftware (formerly known as RemoteControl) user_devices provides a way to perform synchronous and asynchronous communication between labscript BLACS and a program/software/GUI that is  _not_ implemented in labscript. 
 
@@ -239,4 +226,4 @@ Other Implementation Ideas?
 
 *****
 
-    [[category.confluence]] 
+    

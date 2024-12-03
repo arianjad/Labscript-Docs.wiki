@@ -6,8 +6,6 @@ As you read this documentation, follow along with a real example at [https://git
 ## Current Folder Structure
 Our experiment control application uses the following folder structure:
 
-
-```
 experiment_specific_folder_name/
 ├── sequences/
 │   └── device_testing/
@@ -15,8 +13,6 @@ experiment_specific_folder_name/
 ├── subsequences/
 ├── subsequences_globals/
 └── connection_table.py
-```
-
 ### Detailed Description
 
 1.  **sequences/** 
@@ -84,4 +80,4 @@ experiment_specific_folder_name/
 
 *****
 
-    [[category.confluence]] 
+    
