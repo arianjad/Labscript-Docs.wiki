@@ -67,4 +67,4 @@ Each device is made up of 3 classes that handle the various tasks.
 
 *****
 
-[[category.confluence]] 
+    [[category.confluence]] 

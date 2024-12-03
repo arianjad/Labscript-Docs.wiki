@@ -29,4 +29,4 @@ The content by label feature automatically displays related articles based on la
 
 *****
 
-[[category.confluence]] 
+    [[category.confluence]] 
