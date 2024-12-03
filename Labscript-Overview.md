@@ -11,5 +11,4 @@ python + runmanager globals → runmanager compiler→ runviewer verification→
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

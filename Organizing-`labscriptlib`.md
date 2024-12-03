@@ -84,5 +84,4 @@ experiment_specific_folder_name/
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

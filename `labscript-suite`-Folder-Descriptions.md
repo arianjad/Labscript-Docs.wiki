@@ -120,5 +120,4 @@ Some folders may be specific to individual PC setups. These are created during t
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

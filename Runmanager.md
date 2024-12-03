@@ -32,5 +32,4 @@ functionalities
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

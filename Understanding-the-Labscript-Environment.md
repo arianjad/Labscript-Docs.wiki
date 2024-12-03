@@ -52,5 +52,4 @@ As you are reading the documentation, you may find it helpful to refer to the ac
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

@@ -46,5 +46,4 @@ Specifying param sweeps 
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

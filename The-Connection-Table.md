@@ -228,5 +228,4 @@ def __init__(
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

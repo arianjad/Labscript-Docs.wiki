@@ -145,5 +145,4 @@ The developer install folders (BLACS, labscript-devices, and labscript-utils) co
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

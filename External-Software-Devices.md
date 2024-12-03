@@ -239,5 +239,4 @@ Other Implementation Ideas?
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 

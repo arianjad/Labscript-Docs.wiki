@@ -141,5 +141,4 @@ Related Links
 
 *****
 
-[[category.storage-team]] 
 [[category.confluence]] 
